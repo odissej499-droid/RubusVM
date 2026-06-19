@@ -1,0 +1,16 @@
+pub mod acpi;
+pub mod apic;
+pub mod device;
+pub mod firmware;
+pub mod gpr_bank;
+pub mod idt;
+pub mod iommu;
+pub mod memory_map;
+pub mod pci;
+pub mod pic;
+pub mod ram_storage;
+pub mod segmentation;
+pub mod system_bus;
+pub mod timer;
+pub mod tpm;
+pub mod vga_screen;

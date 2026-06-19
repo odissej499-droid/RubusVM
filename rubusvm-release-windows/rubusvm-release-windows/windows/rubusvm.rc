@@ -1,0 +1,2 @@
+#define IDI_RUBUSVM 101
+IDI_RUBUSVM ICON "assets/rubusvm.ico"
